@@ -1,16 +1,35 @@
 ## Hi there 👋
+I'm Yusra,
+I am an AI Developer | Software Engineer | Full-Stack Developer and All About Coding.
 
-<!--
-**Yuuh-Fahmi/Yuuh-Fahmi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Passionate about building intelligent systems, scalable applications, and innovative digital solutions. I specialize in Artificial Intelligence, Software Development, and Modern Web Technologies.
 
-Here are some ideas to get you started:
+💡 What I Do:
+- Artificial Intelligence & Machine Learning
+- Web Development (Frontend & Backend)
+- Software Engineering
+- Problem Solving & System Design
+- Open Source Contributions
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🛠️ Tech Stack:
+- Python
+- JavaScript
+- HTML & CSS
+- C Programming
+- Git & GitHub
+- AI & Machine Learning
+
+🌱 Currently:
+- Building AI-powered solutions
+- Exploring advanced software architectures
+- Contributing to innovative projects
+
+📈 Goals:
+- Create impactful AI products
+- Develop high-quality software solutions
+- Collaborate with developers worldwide
+
+📫 Let's Connect:
+Always open to collaboration, innovation, and exciting opportunities.
+
+"Turning ideas into intelligent solutions 👋
